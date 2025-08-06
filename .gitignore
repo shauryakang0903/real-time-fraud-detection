@@ -1,0 +1,21 @@
+# Ignore data and model files
+data/
+models/
+*.csv
+*.joblib
+*.pkl
+*.log
+
+# VSCode and Python junk
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
